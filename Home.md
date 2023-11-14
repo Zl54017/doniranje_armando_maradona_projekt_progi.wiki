@@ -1,4 +1,4 @@
-Welcome to the doniranje_armando_maradona_projekt_progi wiki!
+Dobrodošli na Doniranje_krvi wiki! U nastavku se nalazi dokumentacija projekta iz predmeta Programsko Inženjerstvo.
 
 
 # Programsko inženjerstvo ak.god 2023./2024.
