@@ -1,9 +1,9 @@
 Welcome to the doniranje_armando_maradona_projekt_progi wiki!
 
 
-#Programsko inženjerstvo ak.god 2023./2024.
+# Programsko inženjerstvo ak.god 2023./2024.
 
-#Programsko inženjerstvo - darivanje krvi
+# Programsko inženjerstvo - darivanje krvi
 
 ##### Grupa: TG07 Grupa 1 - Armando Maradona
 ##### Tim:
