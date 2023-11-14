@@ -5,4 +5,4 @@
 |  0.3 | Dopisane upute za povijest dokumentacije. Dodan opis projektnog zadatka  |Bruna Matić | 1.11.2023.   |
 |  0.4 | Povijest rada, trenutni status implementacije. Ažuriran prikaz aktivnosti grupe, specifikacija programske potpore | Bruna Matić, Zvonko Lelas | 2.11.2023. |
 |  0.5 | Dodani funkcionalni zahtjevi u potpunosti. Uređena baza podataka | Jana Matić, Jelena Lončar, Nikola Marić | 7.11.2023. |
-|  0.6 | Dodani sekvencijski dijagrami i dijagrami razreda. Ažuriran popis literature te tablica aktivnosti grupe. Dokumentacija prebačena iz LaTeXa u Wiki | Zvonko Lelas, Nikola Borzić, Bruna Matić | 14.7.2023.
+|  0.6 | Dodani sekvencijski dijagrami i dijagrami razreda. Ažuriran popis literature te tablica aktivnosti grupe. Dokumentacija prebačena iz LaTeXa u Wiki | Zvonko Lelas, Nikola Borzić, Bruna Matić | 14.11.2023.
