@@ -6,4 +6,4 @@
 |  0.4 | Povijest rada, trenutni status implementacije. Ažuriran prikaz aktivnosti grupe, specifikacija programske potpore | Bruna Matić, Zvonko Lelas | 2.11.2023. |
 |  0.5 | Dodani funkcionalni zahtjevi u potpunosti. Uređena baza podataka | Jana Matić, Jelena Lončar, Nikola Marić | 7.11.2023. |
 |  0.6 | Dodani sekvencijski dijagrami i dijagrami razreda. Ažuriran popis literature te tablica aktivnosti grupe. Dokumentacija prebačena iz LaTeXa u Wiki | Zvonko Lelas, Nikola Borzić, Bruna Matić | 14.11.2023.
-|  0.7 | Završena revizija dokumentacije. Promjena baze podataka, dodavanje klasnog dijagrama te ispravak UML dijagrama i sekvencijskih dijagrama | Zvonko Lelas, Bruna Matić, Bruno Galić, Nikola Marić, Jelena Lončar | 17. 11. 2023.
+|  0.7 | Završena revizija dokumentacije. Promjena baze podataka, dodavanje klasnog dijagrama te ispravak UML dijagrama i sekvencijskih dijagrama | Zvonko Lelas, Bruna Matić, Bruno Galić, Nikola Marić, Jelena Lončar | 17.11.2023.
